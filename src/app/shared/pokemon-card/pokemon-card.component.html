@@ -1,0 +1,21 @@
+<ion-card class="pokemon-card">
+  <div class="imagem">
+    <ion-img
+      *ngIf="pokemon.sprites.front_default; else semImagem"
+      [src]="pokemon.sprites.front_default"
+      [alt]="'Imagem do Pokémon ' + pokemon.name"
+    ></ion-img>
+    <ng-template #semImagem>
+      <p class="sem-imagem">Imagem indisponível</p>
+    </ng-template>
+  </div>
+
+  <ion-card-header>
+    <ion-card-subtitle>Nº {{ pokemon.id }}</ion-card-subtitle>
+    <ion-card-title>{{ pokemon.name | titlecase }}</ion-card-title>
+  </ion-card-header>
+
+  <ion-card-content>
+    <strong>Peso:</strong> {{ pesoKg | number: '1.1-1' }} kg
+  </ion-card-content>
+</ion-card>

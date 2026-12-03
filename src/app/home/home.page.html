@@ -1,0 +1,20 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>Pokémon Aleatório</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-button expand="block" (click)="buscarPokemon()" [disabled]="carregando">
+    Buscar Pokémon
+  </ion-button>
+
+  <div class="estado-carregando" *ngIf="carregando">
+    <ion-spinner name="crescent"></ion-spinner>
+    <p>Carregando dados do Pokémon...</p>
+  </div>
+
+  <p class="mensagem-erro" *ngIf="erro">{{ erro }}</p>
+
+  <app-pokemon-card *ngIf="pokemon && !carregando" [pokemon]="pokemon"></app-pokemon-card>
+</ion-content>

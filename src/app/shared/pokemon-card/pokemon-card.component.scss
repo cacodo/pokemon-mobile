@@ -1,0 +1,21 @@
+.pokemon-card {
+  text-align: center;
+}
+
+.imagem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  background: var(--ion-color-light);
+
+  ion-img {
+    width: 160px;
+    height: 160px;
+    image-rendering: pixelated;
+  }
+}
+
+.sem-imagem {
+  color: var(--ion-color-medium);
+}
