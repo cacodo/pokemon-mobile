@@ -20,7 +20,7 @@ Aplicativo feito em Ionic com Angular (usando NgModules, sem standalone) para a 
 Você precisa ter o Node.js (versão 20.19+ ou 22+) e o npm instalados.
 
 ```bash
-git clone https://github.com/cacodo/pokemon-mobile?tab=MIT-1-ov-file
+git clone https://github.com/cacodo/pokemon-mobile
 cd pokemon-mobile
 npm install
 npm start
